@@ -11,3 +11,7 @@ qrc_*.cpp
 .qmake.stash
 cltest.*
 report_work/source.docx
+
+# 演示录屏成品（存放于桌面“视频”文件夹，不纳入仓库）
+*.mp4
+docs/demo_raw.mp4
