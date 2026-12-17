@@ -1,0 +1,12 @@
+# Qt / MSVC 编译产物
+debug/
+release/
+**/debug/
+**/release/
+Makefile*
+*.obj
+*.o
+moc_*.cpp
+qrc_*.cpp
+.qmake.stash
+cltest.*
